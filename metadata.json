@@ -1,0 +1,6 @@
+{
+  "name": "Morrow",
+  "description": "Minimalist, calm smart alarm and morning achievement app with offline exact alarms, interactive wake-up missions across five categories, Morning Identity routines, and gentle streaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
